@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Übergabe – BabyBochum Demo</title>
+<link rel="stylesheet" href="fonts/fonts.css">
+<link rel="stylesheet" href="seite.css">
+</head>
+<body>
+<main>
+<a class="back" href="./">← Zur Demo</a>
+<h1>BabyBochum: Übergabe an die Entwicklung</h1>
+<p>Stand 15.12.2026. Diese Demo zeigt, wie die App nach dem Workshop vom 10.12.2026 aussehen und funktionieren soll. Sie ist die Vorlage für die spätere Umsetzung. Sie ist <strong>kein</strong> Produkt: Es gibt keinen Server, keine Konten und keine echte Chat-Funktion.</p>
+
+<div class="note">Am besten auf dem Handy durchklicken. Die Angaben, die man eingibt, bleiben nur auf dem Gerät. „Demo neu starten“ im Menü setzt alles zurück.</div>
+
+<h2>1. Die Screens</h2>
+<p>Jeder Link öffnet einen Screen direkt, mit Beispieldaten (Babyname „Noa“).</p>
+<table>
+<tr><th>Screen</th><th>Was er zeigt</th></tr>
+<tr><td><a href="./?start=sprache">0 · Sprache</a></td><td>„Tippe auf dein Hallo“: 10 Sprachen, auch von rechts nach links (Arabisch, Farsi). Als App speichern.</td></tr>
+<tr><td><a href="./?start=lebenslage">1 · Was trifft auf dich zu?</a></td><td>Schwanger (Woche) oder Baby (Alter in Monaten). Babyname freiwillig: Die App heißt dann „Baby“ + Name, z. B. <strong>BabyNoel</strong>. Ohne Namen heißt sie <strong>BabyBochum</strong>.</td></tr>
+<tr><td><a href="./?start=wohnort">2 · Wo wohnst du?</a></td><td>Standort oder Stadtteil, Umkreis 1–15 km, „Entfernung egal“, „ganz Bochum“.</td></tr>
+<tr><td><a href="./?start=themen">3 · Womit können wir helfen?</a></td><td>6 Themen, mehrere wählbar: Gesundheit, Geld, Treffen, Ämter, Baby &amp; Kind, Beratung.</td></tr>
+<tr><td><a href="./?start=liste">4 · Liste</a></td><td>Angebote nach Entfernung, Themen-Leiste, aktive Filter, Herz für die Merkliste.</td></tr>
+<tr><td><a href="./?start=liste&amp;sheet=filter">4b · Filter</a></td><td>Sprache des Angebots, Kosten, ohne Anmeldung, Tageszeit, Wochentag, Entfernung.</td></tr>
+<tr><td><a href="./?start=karte">4 · Karte</a></td><td>Angebote als Punkte, Umkreis, Ebenen für Wickelraum, Stillraum und barrierefreies WC, Umschalter „Als Liste“.</td></tr>
+<tr><td><a href="./?start=detail&amp;offer=1">5 · Angebot</a></td><td>Beschreibung in einfacher Sprache, Zeit, Zielgruppe, Sprachen, Weg, „Gut zu wissen“, ähnliche Angebote, Melden.</td></tr>
+<tr><td><a href="./?start=detail&amp;offer=7&amp;sheet=kontakt">5b · Kontakt</a></td><td>Anrufen, E-Mail, Website.</td></tr>
+<tr><td><a href="./?start=merkliste">6 · Merkliste</a></td><td>Gemerkte Angebote.</td></tr>
+<tr><td><a href="./?start=chat">7 · Frag BabyNoa</a></td><td>Chat mit Vorschlagsfragen. Antwortet mit passenden Angeboten.</td></tr>
+<tr><td><a href="./?start=menue">8 · Menü</a></td><td>Zeitstrahl „Was kommt wann?“, Sprache, Baby &amp; App-Name, Melden, Vorlesen, große Schrift, Bewegungen aus.</td></tr>
+<tr><td><a href="./?start=notfall">SOS · Notfall</a></td><td>112, 116 117, Hilfetelefon Schwangere in Not, Hilfetelefon Gewalt gegen Frauen, 110, Geburtsklinik.</td></tr>
+</table>
+
+<h2>2. Was echt ist und was nur Demo</h2>
+<table>
+<tr><th>Funktion</th><th>In der Demo</th><th>Für die echte App</th></tr>
+<tr><td>Angebote</td><td>16 echte Bochumer Angebote aus öffentlichen Quellen, Stand 15.12.2026, ohne Gewähr</td><td>Pflege durch das regionale Netzwerk (CMS), mit Prüfdatum</td></tr>
+<tr><td>Sprachen</td><td>Deutsch und Arabisch (von rechts nach links). Das Arabische hat eine KI übersetzt, es muss noch von einer arabischsprachigen Person geprüft werden. Andere Sprachen zeigen „kommt bald“. <a href="./?start=liste&amp;lang=ar">Liste auf Arabisch</a></td><td>Oberfläche und Angebote übersetzen (maschinell mit Prüfung), Rechts-nach-links für Arabisch und Farsi</td></tr>
+<tr><td>Babyname als App-Name</td><td>Funktioniert: Titel, Kopfzeile, Chat und der Name beim Speichern auf dem Startbildschirm</td><td>Übernehmen</td></tr>
+<tr><td>Als App speichern</td><td>Funktioniert (Web-App/PWA)</td><td>Je nach Umsetzung: Web-App oder App-Store-App</td></tr>
+<tr><td>Standort</td><td>„Meinen Standort nutzen“ setzt nur Bochum-Mitte</td><td>Echter Standort mit Einwilligung</td></tr>
+<tr><td>Karte</td><td>Schematische Zeichnung, Punkte ungefähr an der echten Lage</td><td>Echte Karte (datenschutzfreundlich, z. B. OpenStreetMap)</td></tr>
+<tr><td>Wickelraum, Stillraum, WC</td><td>Nur Beispiel-Punkte</td><td>Echte Orte erheben</td></tr>
+<tr><td>Chat „Frag BabyNoa“</td><td>Feste Fragen und Stichwörter, keine KI</td><td>Wird vom Entwickler gebaut. Hinweis „keine medizinischen Fragen“ beibehalten.</td></tr>
+<tr><td>Spracheingabe (Mikrofon)</td><td>Nur Hinweis</td><td>Später</td></tr>
+<tr><td>Vorlesen</td><td>Nur Schalter</td><td>Vorlesen per Sprachausgabe des Geräts</td></tr>
+<tr><td>Anrufen, E-Mail</td><td>Nur Hinweis mit der Nummer</td><td>Direkt anrufen (<code>tel:</code>) und Mail öffnen</td></tr>
+<tr><td>Website ansehen, Weg in Google Maps</td><td>Funktioniert</td><td>Übernehmen</td></tr>
+<tr><td>Angebot melden, Problem melden</td><td>Nur Hinweis</td><td>Formular an die Redaktion</td></tr>
+<tr><td>Große Schrift, Bewegungen aus</td><td>Funktioniert</td><td>Übernehmen</td></tr>
+<tr><td>Merkliste, eigene Angaben</td><td>Nur auf dem Gerät gespeichert</td><td>Siehe Datenschutz unten</td></tr>
+</table>
+
+<h2>3. Datenfelder eines Angebots</h2>
+<p>So sind die Angebote in der Demo aufgebaut (Datei <code>data/angebote.js</code>). Die Felder lassen sich auf Kontakte und Termine im CMS abbilden.</p>
+<table>
+<tr><th>Feld</th><th>Bedeutung</th></tr>
+<tr><td>Titel, Anbieter</td><td>Name des Angebots und der Einrichtung</td></tr>
+<tr><td>Kategorie</td><td>Gesundheit, Beratung, Geld, Ämter, Treffen, Baby &amp; Kind</td></tr>
+<tr><td>Adresse, Stadtteil, Lage</td><td>Für Umkreissuche und Karte. „Online“ = ohne Ort</td></tr>
+<tr><td>Zeit kurz / lang, Wochentag, Tageszeit</td><td>Für Liste, Detail und Filter</td></tr>
+<tr><td>Kosten, kostenlos ja/nein</td><td>Für Anzeige und Filter</td></tr>
+<tr><td>Ohne Anmeldung ja/nein</td><td>Für Anzeige und Filter</td></tr>
+<tr><td>Für wen</td><td>Schwanger und/oder Baby (Filter) plus Text</td></tr>
+<tr><td>Sprachen</td><td>In welchen Sprachen das Angebot stattfindet</td></tr>
+<tr><td>Beschreibung</td><td>2–3 Sätze in einfacher Sprache</td></tr>
+<tr><td>Gut zu wissen</td><td>3 kurze Punkte (z. B. „Baby darf mitkommen“)</td></tr>
+<tr><td>Weg</td><td>Haltestelle oder Hinweis</td></tr>
+<tr><td>Telefon, Website</td><td>Kontakt</td></tr>
+<tr><td>Quelle, Stand</td><td>Woher die Angabe kommt und wann sie geprüft wurde</td></tr>
+</table>
+
+<h2>4. Worauf es bei der Umsetzung ankommt</h2>
+<p>Diese Punkte sind aus dem Workshop besonders wichtig:</p>
+<ul>
+<li><strong>Ohne Konto:</strong> Das Workshop-Design kommt bewusst <strong>ohne Konto</strong> aus, damit die Hürde für alle niedrig bleibt. Mindestens Suche, Angebote und Notfall sollten ohne Anmeldung gehen.</li>
+<li><strong>Datenschutz:</strong> Im Design ist der Babyname freiwillig und bleibt auf dem Gerät. Schwangerschaftsdaten sind Gesundheitsdaten (Art. 9 DSGVO).</li>
+<li><strong>Mehrsprachigkeit</strong> von Anfang an, einschließlich Rechts-nach-links.</li>
+<li><strong>App-Name nach dem Baby</strong> (BabyNoel …) und der Einstieg „Tippe auf dein Hallo“.</li>
+<li><strong>Notfall-Knopf</strong> auf jedem Screen.</li>
+<li><strong>Barrierefreiheit:</strong> große Schrift, Vorlesen, Bewegungen aus, Tippflächen mindestens 44 px, einfache Sprache.</li>
+<li><strong>Karte mit Orten für Eltern</strong> (Wickelraum, Stillraum, barrierefreies WC).</li>
+<li><strong>Chat</strong> „Frag BabyNoa“ mit klarer Grenze: hilft Angebote finden, beantwortet keine medizinischen Fragen.</li>
+</ul>
+
+<h2>5. Technik der Demo</h2>
+<ul>
+<li>Übersetzung: <code>i18n.js</code> sucht jeden angezeigten deutschen Text im Wörterbuch der Sprache (<code>data/ar.js</code>), Texte mit Zahlen über Muster. Neue Sprache = neue Datei nach diesem Vorbild.</li>
+<li>Statische Seite ohne Server-Logik: <code>index.html</code> (Vorlage aller Screens), <code>app.js</code> (Logik aus dem Design), <code>dc-mini.js</code> (kleine Laufzeit für die Vorlage), <code>shell.js</code> (Bildschirmgröße, Als App speichern, App-Name), <code>data/angebote.js</code> (Angebote und Chat-Fragen).</li>
+<li>Farben, Abstände und Texte stehen direkt in <code>index.html</code> (aus dem Design übernommen). Schriften: Fraunces (Überschriften), Nunito (Text). Hauptfarben: Dunkelbraun #3A1E1E, Gelb #F6CB6B, Creme #FFF4E6, Rot (Notfall) #C8352B.</li>
+<li>Das Design ist für 390 × 844 px gebaut und wird auf die Bildschirmbreite skaliert.</li>
+<li>Keine Verbindungen zu Dritten beim Laden, keine Cookies, keine Statistik.</li>
+</ul>
+</main>
+</body>
+</html>
