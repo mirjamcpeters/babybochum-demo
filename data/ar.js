@@ -17,7 +17,7 @@
     "Navigation": "التنقل", "Notfall": "طوارئ", "Vorlesen": "قراءة بصوت عالٍ", "Teilen": "مشاركة", "Merken": "حفظ",
     "Aus Merkliste entfernen": "إزالة من المحفوظات", "Ansicht": "العرض", "Ansehen": "عرض", "Senden": "إرسال",
     "Impressum": "بيانات الناشر", "Datenschutz": "حماية البيانات", "Demo neu starten": "إعادة تشغيل النسخة التجريبية",
-    "Als App speichern": "حفظ كتطبيق", "Baby": "Baby", "Bochum": "Bochum", "(freiwillig)": "(اختياري)",
+    "Als App speichern": "حفظ كتطبيق", "Bochum": "Bochum", "(freiwillig)": "(اختياري)",
     "Bochum: Förderturm vom Bergbau-Museum, Planetarium, Stadtparkturm und Ruhr-Universität": "بوخوم: برج متحف التعدين، القبة السماوية، برج الحديقة وجامعة الرور",
     "Vier Menschen: eine Schwangere, eine Frau mit Locken, eine Frau mit Kopftuch und ein Vater mit Kind": "أربعة أشخاص: امرأة حامل، امرأة بشعر مجعد، امرأة بحجاب، وأب مع طفله",
 
@@ -31,20 +31,20 @@
     // 1 Lebenslage
     "Schritt 1 von 3": "الخطوة 1 من 3", "Schritt 2 von 3": "الخطوة 2 من 3", "Schritt 3 von 3": "الخطوة 3 من 3",
     "Was trifft auf dich zu?": "ما الذي ينطبق عليكِ؟", "Ich bin": "أنا", "schwanger": "حامل", "Ich habe": "لديّ", "ein Baby": "طفل رضيع",
-    "In welcher Woche bist du?": "في أي أسبوع من الحمل أنتِ؟", "Schwangerschaftswoche": "أسبوع الحمل", "Wie alt ist dein Baby?": "كم عمر طفلك؟",
+    "In welcher Woche bist du?": "في أي أسبوع من الحمل أنتِ؟", "Woche": "أسبوع", "Wie alt ist dein Baby?": "كم عمر طفلك؟",
     "Monat": "شهر", "Monate": "أشهر", "Wie heißt dein Baby?": "ما اسم طفلك؟", "z. B. Sophia oder Tim": "مثلًا: Sophia أو Tim",
     "Deine App heißt dann:": "سيكون اسم تطبيقك:",
 
     // 2 Wohnort
-    "Wo wohnst du?": "أين تسكنين؟", "Dann zeigen wir dir, was in deiner Nähe ist.": "وسنعرض لكِ ما هو قريب منكِ.",
+    "Wo wohnst du?": "أين تسكنين؟", "So können wir dir Kurse, Beratung und Treffen in deiner Nähe zeigen.": "هكذا يمكننا أن نعرض لكِ دورات واستشارات ولقاءات قريبة منكِ.",
     "Meinen Standort nutzen": "استخدام موقعي", "oder Stadtteil wählen": "أو اختاري الحي", "Wie weit darf es sein?": "ما المسافة المناسبة لكِ؟",
     "Kilometer selbst eingeben": "أدخلي الكيلومترات بنفسك", "selbst eingeben": "إدخال يدوي", "km": "كم", "1 km": "1 كم", "15 km": "15 كم",
-    "Entfernung egal – alles zeigen": "المسافة لا تهم – اعرض الكل", "Überspringen – ganz Bochum zeigen": "تخطي – اعرض كل Bochum",
+    "Entfernung egal – alles zeigen": "المسافة لا تهم – اعرض الكل",
     "Demo: Dein Standort wurde gefunden (Bochum-Mitte).": "تجريبي: تم العثور على موقعك (Bochum-Mitte).",
 
     // 3 Themen
     "Womit können wir dir helfen?": "كيف يمكننا مساعدتك؟", "Tippe an, was passt. Mehrere gehen.": "اضغطي على ما يناسبك. يمكنك اختيار أكثر من واحد.",
-    "Gesundheit": "الصحة", "Geld": "المال", "Treffen": "لقاءات", "Ämter": "الدوائر الحكومية", "Baby & Kind": "الرضيع والطفل", "Beratung": "استشارة",
+    "Gesundheit": "الصحة", "Geld": "المال", "Treffen": "لقاءات", "Ämter": "الدوائر الحكومية", "Baby": "الرضيع", "Beratung": "استشارة",
     "Hebamme, Ärzte, Krankenhaus": "القابلة، الأطباء، المستشفى", "Elterngeld, Kindergeld, Sparen": "إعانة الوالدين، إعانة الطفل، التوفير",
     "Andere Eltern kennenlernen": "التعرف على آباء وأمهات آخرين", "Papiere, Briefe, Urkunden, Aufenthalt": "أوراق، رسائل، وثائق، إقامة",
     "Kurse, Betreuung,\nSpiel": "دورات، رعاية،\nلعب", "Schwangerschaft, Sorgen, Rechte": "الحمل، المخاوف، الحقوق",
@@ -86,7 +86,7 @@
     "Ich finde keine Hebamme": "لا أجد قابلة", "Wo bekomme ich Hilfe beim Elterngeld?": "أين أجد مساعدة في إعانة الوالدين؟",
     "In welches Krankenhaus zur Geburt?": "إلى أي مستشفى أذهب للولادة؟", "Ich habe wenig Geld in der Schwangerschaft": "لدي القليل من المال أثناء الحمل",
     "Wo treffe ich andere Eltern?": "أين ألتقي بآباء وأمهات آخرين؟", "Ich habe Fragen an die Stadt": "لدي أسئلة للبلدية",
-    "Auf hebammen-in-bochum.de findest du Hebammen in Bochum. Im St. Elisabeth-Hospital gibt es außerdem eine kostenlose Hebammensprechstunde.": "على موقع hebammen-in-bochum.de تجدين قابلات في Bochum. وفي مستشفى St. Elisabeth-Hospital توجد أيضًا استشارة مجانية مع قابلة.",
+    "Auf ammely.de findest du Hebammen in deiner Nähe. Im St. Elisabeth-Hospital gibt es außerdem eine kostenlose Hebammensprechstunde.": "على موقع ammely.de تجدين قابلات قريبات منكِ. وفي مستشفى St. Elisabeth-Hospital توجد أيضًا استشارة مجانية مع قابلة.",
     "Für Bochum ist das Versorgungsamt in Dortmund zuständig. Hilfe beim Antrag bekommst du zum Beispiel bei den Babylotsinnen oder in einer Beratungsstelle.": "مكتب Versorgungsamt في Dortmund هو المسؤول عن Bochum. يمكنك الحصول على مساعدة في الطلب مثلًا من مرشدات الأطفال (Babylotsinnen) أو في مركز استشارة.",
     "Im St. Elisabeth-Hospital gibt es regelmäßig Infoveranstaltungen zum Kreißsaal. Im Notfall findest du die Klinik auch unter SOS.": "في مستشفى St. Elisabeth-Hospital توجد لقاءات تعريفية منتظمة عن غرفة الولادة. في حالة الطوارئ تجدين المستشفى أيضًا تحت SOS.",
     "Bei einer Schwangerschaftsberatung kannst du Geld aus der Bundesstiftung Mutter und Kind beantragen. Das musst du vor der Geburt tun.": "في مركز استشارات الحمل يمكنك طلب مال من المؤسسة الاتحادية «الأم والطفل». يجب أن تفعلي ذلك قبل الولادة.",
@@ -94,6 +94,8 @@
     "Das Familienbüro der Stadt Bochum berät dich kostenlos, auch am Telefon oder per Video.": "مكتب العائلة في بلدية Bochum يقدم لك استشارة مجانية، أيضًا بالهاتف أو بالفيديو.",
 
     // 8 Menü
+    "Zeitplan": "الجدول", "Ändern": "تغيير", "Jetzt": "الآن", "Fertig": "تم",
+    "Diese App zeigt dir Hilfe und Angebote in Bochum: Hebammen, Kurse, Beratung, Geld und Treffen. Drei kurze Fragen, dann geht es los.": "يعرض لكِ هذا التطبيق المساعدة والعروض في Bochum: قابلات، دورات، استشارات، مال ولقاءات. ثلاثة أسئلة قصيرة ثم نبدأ.",
     "Was kommt wann?": "ماذا يأتي ومتى؟", "Sprache ändern": "تغيير اللغة", "Mein Baby & App-Name": "طفلي واسم التطبيق",
     "Neues Angebot melden": "اقتراح عرض جديد", "Problem mit Angebot melden": "الإبلاغ عن مشكلة في عرض",
     "So ist es für dich leichter": "هكذا يصبح الأمر أسهل لكِ", "Texte vorlesen": "قراءة النصوص بصوت عالٍ", "Große Schrift": "خط كبير",
@@ -101,13 +103,12 @@
     "Vorlesen ist aus.": "القراءة بصوت عالٍ متوقفة.", "Vorlesen ist an. Tippe auf einen Text, dann wird er vorgelesen.": "القراءة بصوت عالٍ مفعّلة. اضغطي على نص ليُقرأ لكِ.",
     "Demo: Diese Seite gibt es in der fertigen App.": "تجريبي: هذه الصفحة ستكون في التطبيق النهائي.",
     "früh": "مبكرًا", "ab Woche 12": "من الأسبوع 12", "ab Woche 25": "من الأسبوع 25", "ab Woche 30": "من الأسبوع 30", "ab Woche 34": "من الأسبوع 34",
-    "0–8 Wochen": "0–8 أسابيع", "ab 3 Monate": "من 3 أشهر", "ab 6 Monate": "من 6 أشهر", "1 Jahr": "سنة واحدة", "2 Jahre": "سنتان", "nach der Geburt": "بعد الولادة",
+    "0–8 Wochen": "0–8 أسابيع", "ab 3 Monate": "من 3 أشهر", "ab 6 Monate": "من 6 أشهر", "12 Monate": "12 شهرًا", "nach der Geburt": "بعد الولادة",
     "Hebamme suchen – am besten gleich am Anfang": "ابحثي عن قابلة – الأفضل من البداية", "Mutterpass und Vorsorge bei der Frauenärztin": "دفتر الأمومة والفحوصات عند طبيبة النساء",
     "Geburtsvorbereitungskurs": "دورة التحضير للولادة", "Klinik anschauen, Kreißsaal-Infoabend": "زيارة المستشفى، أمسية تعريفية عن غرفة الولادة",
     "Tasche für die Klinik packen": "تجهيز حقيبة المستشفى", "Elterngeld und Kindergeld beantragen": "طلب إعانة الوالدين وإعانة الطفل",
     "Hebamme kommt nach Hause, Geburtsurkunde holen": "القابلة تزورك في البيت، استلام شهادة الميلاد", "Babyschwimmen, Krabbelgruppe": "سباحة الرضع، مجموعة الحبو",
     "Kita-Platz suchen und anmelden": "البحث عن مكان في الحضانة والتسجيل", "Kita oder Tagesmutter, Spielgruppen": "حضانة أو مربية نهارية، مجموعات لعب",
-    "Turnen, Musik und Schwimmkurse für Kleinkinder": "رياضة وموسيقى ودورات سباحة للأطفال الصغار",
 
     // SOS
     "Notfall oder kann es warten?": "طوارئ أم يمكن الانتظار؟", "Alle Nummern sind kostenlos.": "كل الأرقام مجانية.", "Lebensgefahr": "خطر على الحياة",
@@ -121,7 +122,7 @@
 
     // Angebote: Titel
     "Kreißsaal-Infoveranstaltung „Geburt im Eli“": "لقاء تعريفي بغرفة الولادة «الولادة في Eli»", "Hebammensprechstunde": "استشارة مع قابلة",
-    "Hebamme finden: Hebammen in Bochum": "ابحثي عن قابلة: قابلات في Bochum", "Stillambulanz": "عيادة الرضاعة", "Geburtshilfe im Augusta": "قسم الولادة في Augusta",
+    "Hebamme finden mit Ammely": "ابحثي عن قابلة مع Ammely", "Stillambulanz": "عيادة الرضاعة", "Geburtshilfe im Augusta": "قسم الولادة في Augusta",
     "Babylotsinnen in der Geburtsklinik": "مرشدات الأطفال في مستشفى الولادة", "Schwangerschaftsberatung": "استشارات الحمل", "Beratung bei pro familia": "استشارة لدى pro familia",
     "Geld aus der Bundesstiftung Mutter und Kind": "مال من المؤسسة الاتحادية «الأم والطفل»", "Elterngeld beantragen": "طلب إعانة الوالدين",
     "Familienbüro der Stadt Bochum": "مكتب العائلة في بلدية Bochum", "Still- und Babytreff": "لقاء الرضاعة والأطفال", "Pflege- und Wickelschulung": "دورة العناية بالطفل وتغيير الحفاض",
@@ -131,7 +132,7 @@
     // Angebote: Anbieter und Orte
     "St. Elisabeth-Hospital (Katholisches Klinikum Bochum)": "St. Elisabeth-Hospital (Katholisches Klinikum Bochum)",
     "St. Elisabeth-Hospital mit der Universitätskinderklinik Bochum": "St. Elisabeth-Hospital مع مستشفى الأطفال الجامعي في Bochum",
-    "Verzeichnis der Hebammen in Bochum": "دليل القابلات في Bochum", "Augusta-Kranken-Anstalt, Frauenheilkunde und Geburtshilfe": "Augusta-Kranken-Anstalt، قسم أمراض النساء والولادة",
+    "Deutscher Hebammenverband": "الاتحاد الألماني للقابلات", "Augusta-Kranken-Anstalt, Frauenheilkunde und Geburtshilfe": "Augusta-Kranken-Anstalt، قسم أمراض النساء والولادة",
     "Gemeinsames Versorgungsamt der Städte Dortmund, Bochum und Hagen": "Versorgungsamt المشترك لمدن Dortmund وBochum وHagen",
     "Stadt Bochum, Familienbüro": "بلدية Bochum، مكتب العائلة", "Familienforum Ruhr": "Familienforum Ruhr", "donum vitae Bochum e. V.": "donum vitae Bochum e. V.",
     "pro familia Beratungsstelle Bochum": "مركز استشارات pro familia في Bochum",
@@ -167,7 +168,7 @@
     // Angebote: Beschreibungen
     "Die Geburtsklinik stellt sich vor: Kreißsaal, Frauenklinik und die Station für Frühgeborene. Du kannst alle Fragen zur Geburt stellen. Die Anmeldung läuft über das Familienforum Ruhr.": "مستشفى الولادة يعرّف بنفسه: غرفة الولادة، قسم النساء، وقسم الأطفال الخُدّج. يمكنك طرح كل أسئلتك عن الولادة. التسجيل عبر Familienforum Ruhr.",
     "Eine Hebamme berät dich persönlich oder am Telefon zu Schwangerschaft und Geburt. Ruf einfach an und mach einen Termin. Eine Liste mit Hebammen bekommst du per E-Mail.": "قابلة تقدم لك استشارة شخصيًا أو بالهاتف عن الحمل والولادة. اتصلي واحجزي موعدًا. ستحصلين على قائمة بالقابلات عبر البريد الإلكتروني.",
-    "Hier findest du Hebammen in Bochum. Such dir am besten früh in der Schwangerschaft eine Hebamme. Sie hilft dir auch nach der Geburt zu Hause.": "هنا تجدين قابلات في Bochum. الأفضل أن تبحثي عن قابلة في وقت مبكر من الحمل. ستساعدك أيضًا في البيت بعد الولادة.",
+    "Auf ammely.de findest du Hebammen in deiner Nähe. Such dir am besten früh in der Schwangerschaft eine Hebamme. Sie hilft dir auch nach der Geburt zu Hause.": "على موقع ammely.de تجدين قابلات قريبات منكِ. الأفضل أن تبحثي عن قابلة في وقت مبكر من الحمل. ستساعدك أيضًا في البيت بعد الولادة.",
     "Die Stillambulanz hilft bei Fragen und Problemen beim Stillen und bei Babynahrung. Wer im St. Elisabeth-Hospital entbunden hat, zahlt nichts. Alle anderen zahlen einmal 30 Euro.": "عيادة الرضاعة تساعد في الأسئلة والمشاكل المتعلقة بالرضاعة وتغذية الرضيع. من ولدت في St. Elisabeth-Hospital لا تدفع شيئًا. الأخريات يدفعن 30 يورو مرة واحدة.",
     "Eine Geburtsklinik in der Bochumer Innenstadt. Frag dort nach einem Termin zum Kennenlernen. So weißt du vorher, wohin du zur Geburt fährst.": "مستشفى ولادة في وسط مدينة Bochum. اسألي هناك عن موعد للتعارف. هكذا تعرفين مسبقًا إلى أين تذهبين للولادة.",
     "Babylotsinnen helfen dir bei Alltagsfragen rund um die Geburt. Zum Beispiel bei der Suche nach einer Hebamme, beim Elterngeld oder Kindergeld und bei Kursen. Das Gespräch ist freiwillig.": "مرشدات الأطفال (Babylotsinnen) يساعدنك في أسئلة الحياة اليومية حول الولادة. مثلًا في البحث عن قابلة، وفي إعانة الوالدين أو إعانة الطفل، وفي الدورات. الحديث اختياري.",
@@ -213,10 +214,12 @@
     [/^in Bochum-(.+) · alle Entfernungen$/, "في Bochum-$1 · كل المسافات"],
     [/^Baby(\S*) · (\d+)\. Woche$/, "Baby$1 · الأسبوع $2"],
     [/^Baby(\S*) · Baby, (\d+) Mon\.$/, "Baby$1 · رضيع، $2 أشهر"],
+    [/^(\d+)\. Woche$/, "الأسبوع $1"],
+    [/^Baby, (\d+) Mon\.$/, "رضيع، $1 أشهر"],
     [/^Hallo! Ich bin Baby(\S*)\. Was möchtest du wissen\? Du kannst schreiben, sprechen oder eine Frage antippen\.$/, "مرحبًا! أنا Baby$1. ماذا تريدين أن تعرفي؟ يمكنك الكتابة أو التحدث أو الضغط على سؤال."],
     [/^Frag Baby(\S*)$/, "اسألي Baby$1"],
     [/^Über Baby(\S*)$/, "عن Baby$1"],
-    [/^Baby(\S*): Angebote rund um Schwangerschaft, Geburt und die ersten Jahre in Bochum\.$/, "Baby$1: عروض حول الحمل والولادة والسنوات الأولى في Bochum."],
+    [/^Baby(\S*): Angebote rund um Schwangerschaft, Geburt und das erste Jahr in Bochum\.$/, "Baby$1: عروض حول الحمل والولادة والسنة الأولى في Bochum."],
     [/^In meiner Sprache \((.+)\)$/, function (_, l) { return "بلغتي (" + T(l) + ")"; }],
     [/^(.+) – Filter entfernen$/, function (_, x) { return T(x) + " – إزالة التصفية"; }],
     [/^(.+) ansehen$/, function (_, x) { return "عرض: " + T(x); }],

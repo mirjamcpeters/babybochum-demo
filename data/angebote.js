@@ -45,14 +45,14 @@ window.BB_ANGEBOTE = [
     stop: "Mitten in der Innenstadt", url: "https://www.klinikum-bochum.de/geburt.html", tel: "0234 509-8264",
     quelle: "https://www.klinikum-bochum.de/geburt.html" },
 
-  { id: 3, t: "Hebamme finden: Hebammen in Bochum", cat: "gesund", org: "Verzeichnis der Hebammen in Bochum",
+  { id: 3, t: "Hebamme finden mit Ammely", cat: "gesund", org: "Deutscher Hebammenverband",
     addr: "Online", where: "ganz Bochum", lat: null, lon: null,
     when: "Online", day: "", tod: "morgens", whenLong: "Jederzeit online",
-    price: "Kostenlos", free: true, easy: true, for: ["preg", "baby"], forTxt: "Schwangere und Eltern mit Baby", langs: "",
-    desc: "Hier findest du Hebammen in Bochum. Such dir am besten früh in der Schwangerschaft eine Hebamme. Sie hilft dir auch nach der Geburt zu Hause.",
+    price: "Kostenlos", free: true, easy: false, for: ["preg", "baby"], forTxt: "Schwangere und Eltern mit Baby", langs: "",
+    desc: "Auf ammely.de findest du Hebammen in deiner Nähe. Such dir am besten früh in der Schwangerschaft eine Hebamme. Sie hilft dir auch nach der Geburt zu Hause.",
     good: ["Früh suchen lohnt sich", "Hebamme zahlt die Krankenkasse", "Auch für die Zeit nach der Geburt"],
-    stop: "Online", url: "https://www.hebammen-in-bochum.de", tel: "",
-    quelle: "https://www.klinikum-bochum.de/geburt.html (Verweis)" },
+    stop: "Online", url: "https://www.ammely.de", tel: "",
+    quelle: "https://hebammenverband.de/hebammensuche-leicht-gemacht-mit-ammely" },
 
   { id: 4, t: "Stillambulanz", cat: "gesund", org: "St. Elisabeth-Hospital (Katholisches Klinikum Bochum)",
     addr: "Station 17, Bleichstraße 15, 44787 Bochum", where: "Mitte", lat: 51.4784, lon: 7.2210,
@@ -174,7 +174,7 @@ window.BB_ANGEBOTE = [
 
 /* Demo-Chat: feste Fragen und Antworten. Die echte Chat-Funktion baut der Entwickler. */
 window.BB_CHAT = [
-  { q: "Ich finde keine Hebamme", a: "Auf hebammen-in-bochum.de findest du Hebammen in Bochum. Im St. Elisabeth-Hospital gibt es außerdem eine kostenlose Hebammensprechstunde.", id: 3 },
+  { q: "Ich finde keine Hebamme", a: "Auf ammely.de findest du Hebammen in deiner Nähe. Im St. Elisabeth-Hospital gibt es außerdem eine kostenlose Hebammensprechstunde.", id: 3 },
   { q: "Wo bekomme ich Hilfe beim Elterngeld?", a: "Für Bochum ist das Versorgungsamt in Dortmund zuständig. Hilfe beim Antrag bekommst du zum Beispiel bei den Babylotsinnen oder in einer Beratungsstelle.", id: 10 },
   { q: "In welches Krankenhaus zur Geburt?", a: "Im St. Elisabeth-Hospital gibt es regelmäßig Infoveranstaltungen zum Kreißsaal. Im Notfall findest du die Klinik auch unter SOS.", id: 1 },
   { q: "Ich habe wenig Geld in der Schwangerschaft", a: "Bei einer Schwangerschaftsberatung kannst du Geld aus der Bundesstiftung Mutter und Kind beantragen. Das musst du vor der Geburt tun.", id: 9 },
